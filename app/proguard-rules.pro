@@ -1,0 +1,4 @@
+-keepattributes Signature
+-keepattributes *Annotation*
+-keep class com.doctorbooking.app.data.model.** { *; }
+-keep class com.google.firebase.** { *; }

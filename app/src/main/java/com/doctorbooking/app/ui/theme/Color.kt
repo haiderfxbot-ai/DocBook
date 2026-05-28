@@ -1,0 +1,26 @@
+package com.doctorbooking.app.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+val Primary = Color(0xFF006D77)
+val PrimaryDark = Color(0xFF004F56)
+val PrimaryLight = Color(0xFF83C5BE)
+val Secondary = Color(0xFF83C5BE)
+val Accent = Color(0xFFFFB703)
+val AccentLight = Color(0xFFFFD54F)
+val Background = Color(0xFFF8F9FA)
+val Surface = Color(0xFFFFFFFF)
+val Error = Color(0xFFD32F2F)
+val ErrorLight = Color(0xFFFFCDD2)
+val OnPrimary = Color(0xFFFFFFFF)
+val OnBackground = Color(0xFF1A1A2E)
+val OnSurface = Color(0xFF1A1A2E)
+val OnSurfaceVariant = Color(0xFF6B7280)
+val CardBackground = Color(0xFFFFFFFF)
+val DividerColor = Color(0xFFE5E7EB)
+val SuccessColor = Color(0xFF10B981)
+val WarningColor = Color(0xFFF59E0B)
+val PendingColor = Color(0xFFF59E0B)
+val ConfirmedColor = Color(0xFF3B82F6)
+val CompletedColor = Color(0xFF10B981)
+val CancelledColor = Color(0xFFEF4444)

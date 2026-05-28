@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="accent">#FFB703</color>
+    <color name="background">#F8F9FA</color>
+    <color name="error">#D32F2F</color>
+    <color name="on_background">#1A1A2E</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="primary">#006D77</color>
+    <color name="primary_dark">#004F56</color>
+    <color name="secondary">#83C5BE</color>
+    <color name="surface">#FFFFFF</color>
+    <string name="app_name">DocBook</string>
+    <string name="gcm_defaultSenderId" translatable="false">000000000000</string>
+    <string name="google_api_key" translatable="false">AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</string>
+    <string name="google_app_id" translatable="false">1:000000000000:android:0000000000000000</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA</string>
+    <string name="google_storage_bucket" translatable="false">placeholder-project.appspot.com</string>
+    <string name="project_id" translatable="false">placeholder-project</string>
+    <style name="Theme.DoctorBookingApp" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+    </style>
+</resources>
