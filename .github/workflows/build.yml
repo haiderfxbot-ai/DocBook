@@ -24,15 +24,16 @@ jobs:
       - name: Setup Android SDK
         uses: android-actions/setup-android@v3
 
-      - name: Decode google-services.json
+      - name: Create google-services.json from secret
         env:
-          FIREBASE_CONFIG: ${{ secrets.FIREBASE_GOOGLE_SERVICES_JSON }}
+          FIREBASE_CONFIG: ${{ secrets.GOOGLE_SERVICES_JSON }}
         run: |
           if [ -n "$FIREBASE_CONFIG" ]; then
-            echo "$FIREBASE_CONFIG" | base64 -d > app/google-services.json
-            echo "google-services.json decoded from secret"
+            echo "$FIREBASE_CONFIG" > app/google-services.json
+            echo "google-services.json created from secret"
           else
-            echo "Warning: FIREBASE_GOOGLE_SERVICES_JSON secret not set"
+            echo "Warning: GOOGLE_SERVICES_JSON secret not set"
+            exit 1
           fi
 
       - name: Grant execute permission for gradlew
